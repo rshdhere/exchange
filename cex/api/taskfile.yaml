@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://taskfile.dev/schema.json
+
+version: '3'
+
+vars:
+  GREETING: Hello, world!
+
+tasks:
+  dev:
+    desc: runs cex's api in local-dev
+    cmds:
+      - go run cmd/main.go
+  build:
+    desc: production build for centralized-exchange's API layer
+    cmds:
+      - go build -o api cmd/main.go
