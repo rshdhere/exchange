@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://taskfile.dev/schema.json
+
+version: '3'
+
+tasks:
+  dev:
+    desc: run perps in local-dev
+    cmds:
+      - go run cmd/main.go
+  build:
+    desc: production build for perps
+    cmds:
+      - go build -o perps cmd/main.go

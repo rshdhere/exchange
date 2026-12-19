@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://taskfile.dev/schema.json
+
+version: '3'
+
+tasks:
+  dev:
+    desc: run spot in local-dev
+    cmds:
+      - go run cmd/main.go
+  build:
+    desc: production build of spot
+    cmds:
+      - go build -o spot cmd/main.go

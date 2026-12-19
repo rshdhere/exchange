@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://taskfile.dev/schema.json
+
+version: '3'
+
+tasks:
+  dev:
+    desc: run p2p in local-dev
+    cmds:
+      - go run cmd/main.go
+  build:
+    desc: production build for p2p in centralized-exchange
+    cmds:
+      - go build -o p2p cmd/main.go

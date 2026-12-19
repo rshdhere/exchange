@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://taskfile.dev/schema.json
+
+version: '3'
+
+tasks:
+  dev:
+    desc: runs the swaps in local-dev
+    cmds:
+      - go run cmd/main.go
+  build:
+    desc: production build of swaps
+    cmds:
+      - go build -o swaps cmd/main.go
