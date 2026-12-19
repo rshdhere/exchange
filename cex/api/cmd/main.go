@@ -1,7 +1,17 @@
 package main
 
-import "fmt"
+import (
+	"log"
+
+	"github.com/gofiber/fiber/v3"
+)
 
 func main() {
-	fmt.Println("here goes api")
+	app := fiber.New()
+
+	app.Get("/health", func(c fiber.Ctx) error {
+		return c.SendString("status is healthy")
+	})
+
+	log.Fatal(app.Listen(":3000"))
 }
